@@ -1,0 +1,6 @@
+body{font-family:Arial,sans-serif;background:#222;color:#fff;text-align:center}
+.container{padding:20px}
+.board{display:grid;grid-template-columns:repeat(4,80px);gap:10px;justify-content:center;margin:20px auto}
+.card{width:80px;height:80px;background:#3498db;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:30px;cursor:pointer}
+.flipped{background:#fff;color:#000}
+button{padding:10px 20px;border:none;border-radius:8px;cursor:pointer}
