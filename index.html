@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -7,12 +7,20 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="container">
-<h1>Memory Card Game</h1>
-<p>Match all pairs!</p>
-<div id="gameBoard" class="board"></div>
-<button onclick="startGame()">Restart Game</button>
-</div>
+<main class="container">
+  <div class="head">
+    <svg class="head-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="13" height="16" rx="2"/><path d="M16 5h3a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-3"/></svg>
+    <div>
+      <h1>Memory Card Game</h1>
+      <p class="info">Match all pairs! · எல்லா ஜோடிகளையும் பொருத்தவும்</p>
+    </div>
+  </div>
+  <div id="gameBoard" class="board" aria-label="Memory card board"></div>
+  <button type="button" onclick="startGame()">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
+    Restart Game · மீண்டும் தொடங்கு
+  </button>
+</main>
 <script src="script.js"></script>
 </body>
 </html>

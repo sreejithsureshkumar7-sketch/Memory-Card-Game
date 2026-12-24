@@ -10,7 +10,11 @@ shuffle([...emojis]).forEach(e=>{
 const card=document.createElement('div');
 card.className='card';
 card.dataset.emoji=e;
+card.setAttribute('role','button');
+card.tabIndex=0;
+card.setAttribute('aria-label','Memory card');
 card.onclick=()=>flipCard(card);
+card.onkeydown=(event)=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();flipCard(card);}};
 board.appendChild(card);
 });
 firstCard=secondCard=null;
